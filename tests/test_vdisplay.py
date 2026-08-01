@@ -12,6 +12,7 @@ from urirun_connector_vdisplay import (
 )
 
 ROUTES = {
+    "vdisplay://host/doctor/query/report",
     "vdisplay://host/windows/query/list",
     "vdisplay://host/monitors/query/list",
     "vdisplay://host/window/query/find",
