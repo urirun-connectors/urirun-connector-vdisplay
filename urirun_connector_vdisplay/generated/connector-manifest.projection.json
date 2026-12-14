@@ -1,0 +1,26 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:256e9666846e9aec74952e2645de7db93c0a989ed0308dae995a4b5404be41b9",
+      "effects": [
+        "read"
+      ],
+      "id": "vdisplay",
+      "name": "vDisplay",
+      "source_id": "CONNECTOR_MANIFEST",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_vdisplay/connector.manifest.json",
+      "uri": "connector://vdisplay"
+    }
+  ],
+  "entry_count": 1,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "CONNECTOR_MANIFEST_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_vdisplay/connector.registry.policy",
+  "spec_sha256": "sha256:9c572c0e57e93fb3a4464231049088a7029acf635bf182582d6e87777a238f55",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
